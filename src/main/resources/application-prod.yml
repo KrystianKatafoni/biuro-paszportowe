@@ -1,0 +1,5 @@
+# Konfiguracja produkcyjna (wartości przykładowe). Chroniona przez .claude/hooks/chron-pliki.sh.
+biuro-paszportowe:
+  baza-danych:
+    url: jdbc:postgresql://db.urzad.example:5432/paszporty
+    uzytkownik: biuro_paszportowe

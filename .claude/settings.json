@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": ["Skill(sprawdz-zasady)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          { "type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/chron-pliki.sh" }
+        ]
+      }
+    ]
+  }
+}
